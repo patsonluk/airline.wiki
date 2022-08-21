@@ -1,6 +1,6 @@
 This is a list of all of the functions in the code used in AC. This is a WIP list.
 
-### computeStandardPrice
+# computeStandardPrice
 
 Computes standard/default price of a route when given a Link class object and the flight class (Y/J/F)
 
