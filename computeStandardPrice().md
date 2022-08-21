@@ -1,5 +1,4 @@
-# computeStandardPrice()
-**Function**
+**Type: Function**
 
 Computes standard/default price of a route when given a Link class object and the flight class (Y/J/F)
 
